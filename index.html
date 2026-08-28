@@ -3,24 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Blog sobre a Seleção brasileira</title>
+    <title>Meu Blog sobre Futebol</title>
     <style>
+        body{
+            max-width: 100vw;
+        }
         header{
-            background-color:rgb(57, 57, 168);
-            color:black;
+            background-color: rgb(199, 203, 122);
+            color: rgb(90, 29, 188);
             text-align: center;
-            max-width:1440px;
+            max-width:800px;
             margin: 0 auto;
             padding: 16px;
         }
         main{
-            background-color:rgb(114, 155, 220);
-            color:black;
+            background-color: rgb(220, 198, 241) ;
+            color: #000000;
             margin: 0 auto;
             padding: 16px;
+            display: flex;
+        }
+        img{
+            width:80px;
+            height:80px;
         }
         article{
             display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border: 1px solid darkblue;
+            margin: 16px;
+            gap: 16px;
+            padding: 16px;
+            flex: 1 1 25%;
         }
         .artigo-autor{
             font-weight: bold;
@@ -32,40 +49,76 @@
 </head>
 <body>
     <header>
-        <h1>Meu Blog sobre a seleção brasileira</h1>
-        <p>Vou compartilhar alguns assuntos de futebol, sendo em destaque a seleção brasileira</p>
+        <h1>Meu Blog sobre Futebol</h1>
+        <p>Vou compartilhar alguns conhecimentos de futebol e suas competições</p>
     </header>
-   
+
     <main>
         <article>
-            <img src="Gemini_Generated_Image_xs9120xs9120xs91.png"
-            width="200px"
-            height="200px">
+            <img src="imagem-blog.png">
             <div>
-                <h2>Curiosidades e fatos sobre a seleção brasileira</h2>
+                <h2>Minha primeira sobre o mundo do futebol</h2>
                 <p class="artigo-autor">Por: Gustavo Soares</p>
-                <p>Sejam Bem Vindos! Darei aulas sobre a seleção brasileira</p>
+                <p>Boas vindas ao meu blog! Vou compartilhar curiosidades<br>
+                   sobre as competicoes do futebol.
+                </p>
                 <button>👍<span>0</span></button>
-                <button>🖕<span>0</span></button>
+                <button>🤣<span>0</span></button>
             </div>
         </article>
 
         <article>
-            <img src="segundo.png"
-            width="200px"
-            height="200px">
+            <img src="segundo.png">
             <div>
-                <h2>Curiosidades e fatos sobre a champions league</h2>
+                <h2>Metroidvanias modernos</h2>
                 <p class="artigo-autor">Por: Gustavo Soares</p>
-                <p>Sejam Bem Vindos! Darei aulas sobre a champions league</p>
+                <p>Hollow Knight<br>
+                   Ori and the Will of the Wisps<br>                    
+                   Castlevania: Symphony of the Night<br>
+                   Prince of Persia: The Lost Crown<br></p>
                 <button>👍<span>0</span></button>
-                <button>🖕<span>0</span></button>
+                <button>🤣<span>0</span></button>
+            </div>
+        </article>
+
+        <article>
+            <img src="terceiro.png">
+            <div>
+                <h2>Modificações de Vídeo Games Antigos</h2>
+                <p class="artigo-autor">Por: Gustavo Soares</p>
+                <p>Existem modificações que melhoram a resolução de consoles antigos em
+                   TV's modernas como ModHDMI, Bypass e Scart. Existem também os escalonadore
+                   de imagem como GBS Control e RetroThink e multiplicadores de linhas como
+                   OSSC que melhoram sem precisar modificar o circuito.</p>
+                <button>👍<span>0</span></button>
+                <button>🤣<span>0</span></button>
             </div>
         </article>
     </main>
-
+    
     <footer>
-       <p><strong>Todos os direitos estão reservados ao autor do blog.</strong></p>
+        <p><strong>Todos os direitos estão reservados ao autor do blog.</strong></p>
     </footer>
 </body>
+<script>
+    const botoes = document.querySelectorAll("button");
+
+    botoes.forEach(function (botao) {
+        let curtiu = false;
+        botao.addEventListener("click", botaoClicado);
+
+        function botaoClicado() {
+            console.log("fui clicado");
+            let texto = botao.querySelector("span");
+
+            if (curtiu === false) {
+                texto.textContent++;
+                curtiu = true;
+            } else {
+                texto.textContent--;
+                curtiu = false;
+            }
+        }
+    });
+</script>
 </html>
